@@ -1,0 +1,8 @@
+{
+  "name": "Visionary - Live Accessibility Agent",
+  "description": "A voice-driven live assistant that helps visually impaired users read text, find objects, and take perfectly framed selfies using the Gemini Live API.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}

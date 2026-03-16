@@ -1,0 +1,18 @@
+steps:
+  - name: 'gcr.io/cloud-builders/docker'
+    args:
+      - 'build'
+      - '--build-arg'
+      - 'GEMINI_API_KEY=${_GEMINI_API_KEY}'
+      - '-t'
+      - 'us-central1-docker.pkg.dev/$PROJECT_ID/seemate/seemate:latest'
+      - '.'
+
+  - name: 'gcr.io/cloud-builders/docker'
+    args: ['push', 'us-central1-docker.pkg.dev/$PROJECT_ID/seemate/seemate:latest']
+
+substitutions:
+  _GEMINI_API_KEY: ''
+
+images:
+  - 'us-central1-docker.pkg.dev/$PROJECT_ID/seemate/seemate:latest'

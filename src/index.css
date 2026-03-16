@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-brand: 'Lora', serif;
+  --font-plain: 'Source Sans 3', sans-serif;
+
+  --color-error: #ae521d;
+  --color-error-container: #f2e2d8;
+  --color-inverse-on-surface: #f0f4f1;
+  --color-inverse-primary: #bfd8c3;
+  --color-inverse-surface: #244129;
+  --color-on-error: #feffff;
+  --color-on-error-container: #24160e;
+  --color-on-primary: #ffffff;
+  --color-on-primary-container: #151d17;
+  --color-on-primary-fixed: #151d17;
+  --color-on-primary-fixed-variant: #395f40;
+  --color-on-secondary: #ffffff;
+  --color-on-secondary-container: #151d1b;
+  --color-on-surface: #2C522F;
+  --color-on-surface-variant: #5A7860;
+  --color-on-tertiary: #fffffe;
+  --color-on-tertiary-container: #15181d;
+  --color-on-wheat-chartreuse: #ffffff;
+  --color-on-wheat-chartreuse-container: #1d2111;
+  --color-outline: #8AAA80;
+  --color-outline-variant: #bddac2;
+  --color-primary: #4c7f55;
+  --color-primary-container: #e1e9e2;
+  --color-primary-fixed: #e1e9e2;
+  --color-primary-fixed-dim: #bfd8c3;
+  --color-scrim: #000000;
+  --color-secondary: #4c7f72;
+  --color-secondary-container: #e1e9e7;
+  --color-shadow: #000000;
+  --color-surface: #C8DDD0;
+  --color-surface-container: #d6e5d1;
+  --color-surface-container-high: #cee2ce;
+  --color-surface-container-highest: #cbdfce;
+  --color-surface-container-low: #dde7d4;
+  --color-surface-container-lowest: #e4e9d8;
+  --color-surface-variant: #deece0;
+  --color-tertiary: #4b5e80;
+  --color-tertiary-container: #e0e4ea;
+  --color-wheat-chartreuse: #7f9932;
+  --color-wheat-chartreuse-container: #e9eedc;
+}
+
+body {
+  background-color: var(--color-surface);
+  color: var(--color-on-surface);
+  font-family: var(--font-plain);
+  /* Prevent overscroll bounce on iOS */
+  overscroll-behavior: none;
+  -webkit-user-select: none;
+  user-select: none;
+}
