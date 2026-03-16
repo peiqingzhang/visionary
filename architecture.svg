@@ -1,0 +1,250 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 850" font-family="'Source Sans 3', 'Segoe UI', sans-serif">
+  <defs>
+    <filter id="shadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#000" flood-opacity="0.12"/>
+    </filter>
+    <filter id="shadowLight" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="1" stdDeviation="2" flood-color="#000" flood-opacity="0.08"/>
+    </filter>
+    <linearGradient id="gradGreen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4c7f55"/>
+      <stop offset="100%" style="stop-color:#3a6642"/>
+    </linearGradient>
+    <linearGradient id="gradBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4285F4"/>
+      <stop offset="100%" style="stop-color:#3367D6"/>
+    </linearGradient>
+    <linearGradient id="gradPurple" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#7B61FF"/>
+      <stop offset="100%" style="stop-color:#5B3FD6"/>
+    </linearGradient>
+    <linearGradient id="gradOrange" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FBBC04"/>
+      <stop offset="100%" style="stop-color:#F09D00"/>
+    </linearGradient>
+    <linearGradient id="gradTeal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0085FF"/>
+      <stop offset="100%" style="stop-color:#0066CC"/>
+    </linearGradient>
+    <marker id="arrowGray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#8AAA80"/>
+    </marker>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#4285F4"/>
+    </marker>
+    <marker id="arrowPurple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#7B61FF"/>
+    </marker>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#0085FF"/>
+    </marker>
+    <marker id="arrowOrange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#F09D00"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="850" rx="16" fill="#f8faf8"/>
+
+  <!-- Title -->
+  <text x="600" y="46" text-anchor="middle" font-size="28" font-weight="700" fill="#2C522F" font-family="'Lora', 'Georgia', serif">SeeMate (Visionary)</text>
+  <text x="600" y="72" text-anchor="middle" font-size="14" fill="#5A7860">Voice-Driven AI Accessibility Assistant — System Architecture</text>
+
+  <!-- ═══════════════════ CLIENT TIER ═══════════════════ -->
+  <rect x="40" y="100" width="370" height="340" rx="16" fill="#e1e9e2" stroke="#bddac2" stroke-width="1.5" filter="url(#shadowLight)"/>
+  <text x="225" y="128" text-anchor="middle" font-size="13" font-weight="600" fill="#395f40" letter-spacing="1.5">CLIENT TIER</text>
+
+  <!-- iOS App -->
+  <rect x="70" y="148" width="140" height="110" rx="12" fill="#fff" stroke="#bddac2" stroke-width="1" filter="url(#shadow)"/>
+  <rect x="70" y="148" width="140" height="32" rx="12" fill="url(#gradGreen)"/>
+  <rect x="70" y="168" width="140" height="12" fill="url(#gradGreen)"/>
+  <text x="140" y="170" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">📱 iOS App</text>
+  <text x="140" y="198" text-anchor="middle" font-size="11" fill="#5A7860">Capacitor Shell</text>
+  <text x="140" y="214" text-anchor="middle" font-size="11" fill="#5A7860">React + TypeScript</text>
+  <text x="140" y="230" text-anchor="middle" font-size="11" fill="#5A7860">Vite Build</text>
+  <text x="140" y="246" text-anchor="middle" font-size="10" fill="#8AAA80">Camera · Mic · Audio</text>
+
+  <!-- Web App -->
+  <rect x="240" y="148" width="140" height="110" rx="12" fill="#fff" stroke="#bddac2" stroke-width="1" filter="url(#shadow)"/>
+  <rect x="240" y="148" width="140" height="32" rx="12" fill="url(#gradGreen)"/>
+  <rect x="240" y="168" width="140" height="12" fill="url(#gradGreen)"/>
+  <text x="310" y="170" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">🌐 Web App</text>
+  <text x="310" y="198" text-anchor="middle" font-size="11" fill="#5A7860">Cloud Run Hosted</text>
+  <text x="310" y="214" text-anchor="middle" font-size="11" fill="#5A7860">Same React SPA</text>
+  <text x="310" y="230" text-anchor="middle" font-size="11" fill="#5A7860">Static Serve</text>
+  <text x="310" y="246" text-anchor="middle" font-size="10" fill="#8AAA80">WebRTC · WebAudio</text>
+
+  <!-- Shared UI layer -->
+  <rect x="70" y="278" width="310" height="68" rx="10" fill="#fff" stroke="#bddac2" stroke-width="1" filter="url(#shadowLight)"/>
+  <text x="225" y="300" text-anchor="middle" font-size="12" font-weight="600" fill="#2C522F">Shared Web Layer</text>
+  <text x="225" y="318" text-anchor="middle" font-size="11" fill="#5A7860">AudioStreamer · VideoCapture · ToolHandler</text>
+  <text x="225" y="334" text-anchor="middle" font-size="10" fill="#8AAA80">PCM16 @ 16kHz ↑ · Audio @ 24kHz ↓ · JPEG frames @ 1fps</text>
+
+  <!-- Voice badge -->
+  <rect x="70" y="362" width="310" height="56" rx="10" fill="#4c7f55" filter="url(#shadowLight)"/>
+  <text x="225" y="385" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">🎙️ Voice-First Interface</text>
+  <text x="225" y="403" text-anchor="middle" font-size="11" fill="#bfd8c3">All interactions driven by natural speech — no visual UI required</text>
+
+  <!-- ═══════════════════ GEMINI AI ═══════════════════ -->
+  <rect x="480" y="100" width="280" height="220" rx="16" fill="#e8eef8" stroke="#b3cef5" stroke-width="1.5" filter="url(#shadowLight)"/>
+  <text x="620" y="128" text-anchor="middle" font-size="13" font-weight="600" fill="#3367D6" letter-spacing="1.5">GEMINI AI SERVICES</text>
+
+  <!-- Live API -->
+  <rect x="500" y="148" width="240" height="80" rx="12" fill="#fff" stroke="#b3cef5" stroke-width="1" filter="url(#shadow)"/>
+  <rect x="500" y="148" width="240" height="32" rx="12" fill="url(#gradBlue)"/>
+  <rect x="500" y="168" width="240" height="12" fill="url(#gradBlue)"/>
+  <text x="620" y="170" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">⚡ Gemini Live API</text>
+  <text x="620" y="198" text-anchor="middle" font-size="11" fill="#5A7860">gemini-2.5-flash-native-audio</text>
+  <text x="620" y="214" text-anchor="middle" font-size="10" fill="#8AAA80">WebSocket · Multimodal Streaming · Function Calling</text>
+
+  <!-- Image Gen -->
+  <rect x="500" y="244" width="240" height="56" rx="12" fill="#fff" stroke="#b3cef5" stroke-width="1" filter="url(#shadow)"/>
+  <rect x="500" y="244" width="240" height="28" rx="12" fill="url(#gradBlue)"/>
+  <rect x="500" y="260" width="240" height="12" fill="url(#gradBlue)"/>
+  <text x="620" y="264" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">🎨 Image Generation</text>
+  <text x="620" y="288" text-anchor="middle" font-size="10" fill="#8AAA80">gemini-3.1-flash-image-preview</text>
+
+  <!-- ═══════════════════ FIREBASE ═══════════════════ -->
+  <rect x="830" y="100" width="330" height="220" rx="16" fill="#fef7e0" stroke="#f5dfa0" stroke-width="1.5" filter="url(#shadowLight)"/>
+  <text x="995" y="128" text-anchor="middle" font-size="13" font-weight="600" fill="#E37400" letter-spacing="1.5">FIREBASE</text>
+
+  <rect x="850" y="148" width="130" height="56" rx="10" fill="#fff" stroke="#f5dfa0" stroke-width="1" filter="url(#shadowLight)"/>
+  <text x="915" y="172" text-anchor="middle" font-size="12" font-weight="600" fill="#E37400">🔐 Auth</text>
+  <text x="915" y="192" text-anchor="middle" font-size="10" fill="#8AAA80">User Identity</text>
+
+  <rect x="1010" y="148" width="130" height="56" rx="10" fill="#fff" stroke="#f5dfa0" stroke-width="1" filter="url(#shadowLight)"/>
+  <text x="1075" y="172" text-anchor="middle" font-size="12" font-weight="600" fill="#E37400">🗄️ Firestore</text>
+  <text x="1075" y="192" text-anchor="middle" font-size="10" fill="#8AAA80">Image Metadata</text>
+
+  <rect x="850" y="220" width="290" height="56" rx="10" fill="#fff" stroke="#f5dfa0" stroke-width="1" filter="url(#shadowLight)"/>
+  <text x="995" y="244" text-anchor="middle" font-size="12" font-weight="600" fill="#E37400">📦 Cloud Storage</text>
+  <text x="995" y="262" text-anchor="middle" font-size="10" fill="#8AAA80">Photo &amp; Generated Image Blobs</text>
+
+  <!-- ═══════════════════ BLUESKY ═══════════════════ -->
+  <rect x="830" y="360" width="330" height="130" rx="16" fill="#e8f0ff" stroke="#a0c4f5" stroke-width="1.5" filter="url(#shadowLight)"/>
+  <text x="995" y="388" text-anchor="middle" font-size="13" font-weight="600" fill="#0066CC" letter-spacing="1.5">BLUESKY / AT PROTOCOL</text>
+
+  <rect x="850" y="402" width="130" height="68" rx="10" fill="#fff" stroke="#a0c4f5" stroke-width="1" filter="url(#shadowLight)"/>
+  <text x="915" y="428" text-anchor="middle" font-size="12" font-weight="600" fill="#0066CC">📝 Post</text>
+  <text x="915" y="444" text-anchor="middle" font-size="10" fill="#8AAA80">Text + Images</text>
+  <text x="915" y="458" text-anchor="middle" font-size="10" fill="#8AAA80">(resized &lt; 1MB)</text>
+
+  <rect x="1010" y="402" width="130" height="68" rx="10" fill="#fff" stroke="#a0c4f5" stroke-width="1" filter="url(#shadowLight)"/>
+  <text x="1075" y="428" text-anchor="middle" font-size="12" font-weight="600" fill="#0066CC">📖 Read Feed</text>
+  <text x="1075" y="444" text-anchor="middle" font-size="10" fill="#8AAA80">Timeline (5 posts)</text>
+  <text x="1075" y="458" text-anchor="middle" font-size="10" fill="#8AAA80">Read aloud to user</text>
+
+  <!-- ═══════════════════ GCP INFRA ═══════════════════ -->
+  <rect x="40" y="510" width="1120" height="180" rx="16" fill="#f0f4f1" stroke="#bddac2" stroke-width="1.5" filter="url(#shadowLight)"/>
+  <text x="600" y="538" text-anchor="middle" font-size="13" font-weight="600" fill="#395f40" letter-spacing="1.5">GOOGLE CLOUD — PROJECT: seemate — TERRAFORM IaC</text>
+
+  <!-- Cloud Run -->
+  <rect x="70" y="558" width="220" height="110" rx="12" fill="#fff" stroke="#bddac2" stroke-width="1" filter="url(#shadow)"/>
+  <rect x="70" y="558" width="220" height="32" rx="12" fill="url(#gradGreen)"/>
+  <rect x="70" y="578" width="220" height="12" fill="url(#gradGreen)"/>
+  <text x="180" y="580" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">☁️ Cloud Run</text>
+  <text x="180" y="608" text-anchor="middle" font-size="11" fill="#5A7860">Static SPA serving</text>
+  <text x="180" y="624" text-anchor="middle" font-size="11" fill="#5A7860">Auto-scaling 0→3 instances</text>
+  <text x="180" y="640" text-anchor="middle" font-size="11" fill="#5A7860">Port 8080 · Public access</text>
+  <text x="180" y="656" text-anchor="middle" font-size="10" fill="#8AAA80">seemate-*.run.app</text>
+
+  <!-- Artifact Registry -->
+  <rect x="330" y="558" width="220" height="110" rx="12" fill="#fff" stroke="#bddac2" stroke-width="1" filter="url(#shadow)"/>
+  <rect x="330" y="558" width="220" height="32" rx="12" fill="url(#gradPurple)"/>
+  <rect x="330" y="578" width="220" height="12" fill="url(#gradPurple)"/>
+  <text x="440" y="580" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">📦 Artifact Registry</text>
+  <text x="440" y="608" text-anchor="middle" font-size="11" fill="#5A7860">Docker container images</text>
+  <text x="440" y="624" text-anchor="middle" font-size="11" fill="#5A7860">us-central1-docker.pkg.dev</text>
+  <text x="440" y="640" text-anchor="middle" font-size="11" fill="#5A7860">/seemate/seemate</text>
+  <text x="440" y="656" text-anchor="middle" font-size="10" fill="#8AAA80">Built via Cloud Build</text>
+
+  <!-- Secret Manager -->
+  <rect x="590" y="558" width="220" height="110" rx="12" fill="#fff" stroke="#bddac2" stroke-width="1" filter="url(#shadow)"/>
+  <rect x="590" y="558" width="220" height="32" rx="12" fill="url(#gradOrange)"/>
+  <rect x="590" y="578" width="220" height="12" fill="url(#gradOrange)"/>
+  <text x="700" y="580" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">🔑 Secret Manager</text>
+  <text x="700" y="608" text-anchor="middle" font-size="11" fill="#5A7860">gemini-api-key</text>
+  <text x="700" y="624" text-anchor="middle" font-size="11" fill="#5A7860">IAM-scoped to Cloud Run</text>
+  <text x="700" y="640" text-anchor="middle" font-size="11" fill="#5A7860">service account</text>
+  <text x="700" y="656" text-anchor="middle" font-size="10" fill="#8AAA80">Auto-injected at runtime</text>
+
+  <!-- Cloud Build -->
+  <rect x="850" y="558" width="280" height="110" rx="12" fill="#fff" stroke="#bddac2" stroke-width="1" filter="url(#shadow)"/>
+  <rect x="850" y="558" width="280" height="32" rx="12" fill="url(#gradBlue)"/>
+  <rect x="850" y="578" width="280" height="12" fill="url(#gradBlue)"/>
+  <text x="990" y="580" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">🔨 Cloud Build</text>
+  <text x="990" y="608" text-anchor="middle" font-size="11" fill="#5A7860">cloudbuild.yaml pipeline</text>
+  <text x="990" y="624" text-anchor="middle" font-size="11" fill="#5A7860">Docker build → push to AR</text>
+  <text x="990" y="640" text-anchor="middle" font-size="11" fill="#5A7860">GEMINI_API_KEY via substitution</text>
+  <text x="990" y="656" text-anchor="middle" font-size="10" fill="#8AAA80">Triggered by deploy.sh</text>
+
+  <!-- ═══════════════════ TOOL CALLING ═══════════════════ -->
+  <rect x="480" y="360" width="280" height="130" rx="16" fill="#f3eeff" stroke="#c4b3f5" stroke-width="1.5" filter="url(#shadowLight)"/>
+  <text x="620" y="388" text-anchor="middle" font-size="13" font-weight="600" fill="#5B3FD6" letter-spacing="1.5">FUNCTION CALLING (TOOLS)</text>
+  <text x="620" y="414" text-anchor="middle" font-size="11" fill="#5A7860">enableCamera · disableCamera</text>
+  <text x="620" y="432" text-anchor="middle" font-size="11" fill="#5A7860">takePhoto · generateImage</text>
+  <text x="620" y="450" text-anchor="middle" font-size="11" fill="#5A7860">postToBluesky · readBlueskyFeed</text>
+  <text x="620" y="468" text-anchor="middle" font-size="11" fill="#5A7860">endSession</text>
+
+  <!-- ═══════════════════ CONNECTIONS ═══════════════════ -->
+
+  <!-- Client → Gemini Live (WebSocket) -->
+  <line x1="380" y1="312" x2="500" y2="188" stroke="#4285F4" stroke-width="2.5" stroke-dasharray="8,4" marker-end="url(#arrowBlue)"/>
+  <rect x="395" y="230" width="110" height="22" rx="6" fill="#4285F4" opacity="0.9"/>
+  <text x="450" y="245" text-anchor="middle" font-size="10" font-weight="600" fill="#fff">WebSocket ↕️</text>
+
+  <!-- Client → Firebase -->
+  <path d="M 380 200 Q 600 130 850 200" stroke="#F09D00" stroke-width="2" fill="none" stroke-dasharray="6,3" marker-end="url(#arrowOrange)"/>
+  <rect x="580" y="132" width="80" height="18" rx="5" fill="#F09D00" opacity="0.85"/>
+  <text x="620" y="146" text-anchor="middle" font-size="9" font-weight="600" fill="#fff">HTTPS</text>
+
+  <!-- Client → Bluesky -->
+  <path d="M 380 390 Q 600 430 850 440" stroke="#0085FF" stroke-width="2" fill="none" stroke-dasharray="6,3" marker-end="url(#arrowTeal)"/>
+  <rect x="580" y="428" width="100" height="18" rx="5" fill="#0085FF" opacity="0.85"/>
+  <text x="630" y="442" text-anchor="middle" font-size="9" font-weight="600" fill="#fff">AT Protocol</text>
+
+  <!-- Gemini → Tool Calling -->
+  <line x1="620" y1="300" x2="620" y2="360" stroke="#7B61FF" stroke-width="2" marker-end="url(#arrowPurple)"/>
+  <rect x="630" y="318" width="80" height="18" rx="5" fill="#7B61FF" opacity="0.85"/>
+  <text x="670" y="332" text-anchor="middle" font-size="9" font-weight="600" fill="#fff">Callbacks</text>
+
+  <!-- Tool Calling → Client -->
+  <line x1="480" y1="420" x2="380" y2="380" stroke="#7B61FF" stroke-width="2" stroke-dasharray="6,3" marker-end="url(#arrowPurple)"/>
+
+  <!-- Cloud Run → serves → Web App -->
+  <line x1="180" y1="558" x2="310" y2="258" stroke="#8AAA80" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arrowGray)"/>
+  <rect x="200" y="400" width="60" height="18" rx="5" fill="#8AAA80" opacity="0.7"/>
+  <text x="230" y="413" text-anchor="middle" font-size="9" font-weight="600" fill="#fff">serves</text>
+
+  <!-- AR → Cloud Run -->
+  <line x1="330" y1="613" x2="290" y2="613" stroke="#8AAA80" stroke-width="1.5" marker-end="url(#arrowGray)"/>
+
+  <!-- Secret → Cloud Run -->
+  <line x1="590" y1="613" x2="290" y2="613" stroke="#8AAA80" stroke-width="1.5" stroke-dasharray="4,3"/>
+
+  <!-- Cloud Build → AR -->
+  <line x1="850" y1="613" x2="550" y2="613" stroke="#8AAA80" stroke-width="1.5" marker-end="url(#arrowGray)"/>
+
+  <!-- ═══════════════════ LEGEND ═══════════════════ -->
+  <rect x="40" y="710" width="1120" height="120" rx="12" fill="#fff" stroke="#bddac2" stroke-width="1" filter="url(#shadowLight)"/>
+  <text x="600" y="738" text-anchor="middle" font-size="13" font-weight="700" fill="#2C522F">DATA FLOW</text>
+
+  <!-- Legend items -->
+  <line x1="80" y1="765" x2="130" y2="765" stroke="#4285F4" stroke-width="2.5" stroke-dasharray="8,4"/>
+  <text x="140" y="770" font-size="11" fill="#5A7860">WebSocket (Gemini Live — real-time audio/video/text bidirectional streaming)</text>
+
+  <line x1="80" y1="790" x2="130" y2="790" stroke="#7B61FF" stroke-width="2"/>
+  <text x="140" y="795" font-size="11" fill="#5A7860">Function Calling (Gemini invokes client-side tools via callbacks)</text>
+
+  <line x1="80" y1="815" x2="130" y2="815" stroke="#0085FF" stroke-width="2" stroke-dasharray="6,3"/>
+  <text x="140" y="820" font-size="11" fill="#5A7860">AT Protocol (Bluesky social API — user authenticates with own app password)</text>
+
+  <line x1="620" y1="765" x2="670" y2="765" stroke="#F09D00" stroke-width="2" stroke-dasharray="6,3"/>
+  <text x="680" y="770" font-size="11" fill="#5A7860">Firebase SDK (Auth, Firestore, Storage)</text>
+
+  <line x1="620" y1="790" x2="670" y2="790" stroke="#8AAA80" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="680" y="795" font-size="11" fill="#5A7860">GCP Internal (infra dependencies)</text>
+
+  <rect x="620" y="808" width="50" height="14" rx="4" fill="url(#gradGreen)"/>
+  <text x="680" y="820" font-size="11" fill="#5A7860">Terraform-managed resource</text>
+</svg>
